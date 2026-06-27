@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.jg{
+    display: flex;
+}
+.op{
+   height: 250px;
+   width: 300px;
+   background-image: url("je.jpg");
+   background-size: cover;
+   margin-top: 100px;
+   margin-left: 100px;
+  
+}
+.we{
+    height: 250px;
+    width: 300px;
+    background-image: url("jew.jpg");
+    background-size: cover;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.dssw{
+    height: 250px;
+    width: 200px;
+    background-image: url("jewl.jpg");
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.dl{
+    display: flex;
+}
+span{
+    color: green;
+}
+.djs{
+    display: flex;
+}
+.dls{
+    margin-left: 150px;
+}
+.la{
+    margin-left: 300px;
+}
+.sk{
+    margin-left: 400px;
+}
